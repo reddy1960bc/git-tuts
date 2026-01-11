@@ -1,0 +1,7 @@
+Adding Some Information
+
+Remote Repository
+
+Staging Area
+
+Working Directory
